@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Portfolio</title>
+<meta name="description" content="Data analyst and data scientist portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Hanken+Grotesk:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><i id="prog"></i></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="xh" id="xh" aria-hidden="true"><i class="xh-v"></i><i class="xh-h"></i><b id="xhLabel">x 0000 / y 0000</b></div>
+
+<header class="bar" id="bar">
+  <a class="logo" href="#top" id="logo" aria-label="Back to top"></a>
+  <nav class="nav" id="nav" aria-label="Sections">
+    <i class="ind" id="ind"></i>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="hire" id="hire" href="#contact">Get in touch</a>
+  <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+
+<main id="app"></main>
+
+<noscript><p style="padding:2rem;font-family:sans-serif">This portfolio needs JavaScript to display. Please enable it in your browser.</p></noscript>
+
+<script src="vendor/three/three.min.js"></script>
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
